@@ -1,0 +1,11 @@
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\bin\Debug\CodePC.exe.config
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\bin\Debug\CodePC.exe
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\bin\Debug\CodePC.pdb
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.csproj.AssemblyReference.cache
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.Form1.resources
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.Properties.Resources.resources
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.csproj.GenerateResource.cache
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.csproj.CoreCompileInputs.cache
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.exe
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.pdb
+C:\Users\maith\Documents\GitWork\code_arduino\doc_dien_ap_len_may_tinh\CodePC\CodePC\obj\Debug\CodePC.exe.config
